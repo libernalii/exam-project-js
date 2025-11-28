@@ -1,7 +1,17 @@
+import { mockBooks } from "./mockBooks.js";
+
 class BookStorage {
     constructor() {
         this.storageKey = "books";
-        this.books = this.loadFromLocal() || [];
+
+        const saved = this.loadFromLocal();
+
+        // Якщо нема даних → використовуємо моки
+        this.books = saved || mockBooks;
+
+        if (!saved) {
+            this.saveToLocal();
+        }
     }
 
     // --- Завантаження з LocalStorage ---
