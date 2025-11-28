@@ -1,0 +1,36 @@
+.header {
+    background-color: #5c3d2e; 
+    color: #f8f1e7; 
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+
+     /* Липкий хедер */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.btn-create {
+    background-color: #c97a40; 
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+    font-weight: 600;
+}
+
+.btn-create:hover {
+    background-color: #a8622f;
+}

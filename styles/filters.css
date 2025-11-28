@@ -1,0 +1,23 @@
+.filters-panel {
+    display: flex;
+    gap: 15px;
+    padding: 20px 40px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.filters-panel input,
+.filters-panel select {
+    padding: 10px 14px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    min-width: 180px;
+}
+
+.filters-panel input:focus,
+.filters-panel select:focus {
+    outline: none;
+    border-color: #c97a40;
+    box-shadow: 0 0 0 2px rgba(201,122,64,.2);
+}

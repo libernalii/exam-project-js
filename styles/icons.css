@@ -1,0 +1,51 @@
+/* ----- ІКОНКИ ----- */
+.icon {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.icon-edit {
+    filter: invert(52%) sepia(63%) saturate(606%) hue-rotate(90deg)
+            brightness(92%) contrast(92%);
+}
+
+.icon-delete {
+    filter: invert(33%) sepia(57%) saturate(7480%)
+            hue-rotate(348deg) brightness(91%) contrast(95%);
+}
+
+/* ----- СТИЛІ КНОПОК ----- */
+.btn-edit,
+.btn-delete {
+    padding: 7px 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Редагувати */
+.btn-edit {
+    background: #f3d3b5;
+    color: #5c3d2e;
+}
+
+.btn-edit:hover {
+    background: #e5c3a4;
+}
+
+/* Видалити */
+.btn-delete {
+    background: #f5b2af;
+    color: #7b2e2a;
+}
+
+.btn-delete:hover {
+    background: #e79f9c;
+}
